@@ -1,8 +1,8 @@
 {
  "api_version": "v1",
  "schema_version": 1,
- "data_version": "f06ef1079335",
- "count": 765,
+ "data_version": "b1d0bbcbe8e7",
+ "count": 766,
  "endpoints": {
   "all": "all.json",
   "feeds": "feeds.json",
@@ -61,7 +61,7 @@
    "icon": "character.book.closed.fill",
    "web_icon": "book-a",
    "description": "Dictionaries, translators, stroke order and sentence tools.",
-   "count": 22,
+   "count": 23,
    "path": "categories/dictionary.json"
   },
   {
@@ -700,6 +700,7 @@
    "web-fiction",
    "wechat",
    "weekly",
+   "word-order",
    "worksheets",
    "world",
    "world-history",

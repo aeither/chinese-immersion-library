@@ -19,7 +19,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
   - <img src="assets/icons/headphones.svg" width="14" height="14" alt=""> [Learn Chinese: Podcasts](#learn-chinese-podcasts) · 53
   - <img src="assets/icons/book-open.svg" width="14" height="14" alt=""> [Graded Reading](#graded-reading) · 22
   - <img src="assets/icons/graduation-cap.svg" width="14" height="14" alt=""> [Courses & Grammar](#courses--grammar) · 24
-  - <img src="assets/icons/book-a.svg" width="14" height="14" alt=""> [Dictionaries & Tools](#dictionaries--tools) · 22
+  - <img src="assets/icons/book-a.svg" width="14" height="14" alt=""> [Dictionaries & Tools](#dictionaries--tools) · 23
   - <img src="assets/icons/smartphone.svg" width="14" height="14" alt=""> [Learning Apps](#learning-apps) · 17
   - <img src="assets/icons/badge-check.svg" width="14" height="14" alt=""> [HSK & TOCFL](#hsk--tocfl) · 10
   - <img src="assets/icons/users.svg" width="14" height="14" alt=""> [Tutors & Community](#tutors--community) · 9
@@ -54,7 +54,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
   - <img src="assets/icons/mic.svg" width="14" height="14" alt=""> [Chinese Podcasts](#chinese-podcasts) · 36
   - <img src="assets/icons/radio.svg" width="14" height="14" alt=""> [Radio & Audiobooks](#radio--audiobooks) · 10
 
-**765 resources, 137 picks.** After each entry: **Pick** for well-known, free resources that open without an account, *For learners* when it is made for learners, then level · 简 simplified / 繁 traditional · region · language if not all Chinese · pricing if not free · Chinese subtitles or transcripts as text · login needs.
+**766 resources, 137 picks.** After each entry: **Pick** for well-known, free resources that open without an account, *For learners* when it is made for learners, then level · 简 simplified / 繁 traditional · region · language if not all Chinese · pricing if not free · Chinese subtitles or transcripts as text · login needs.
 
 ## Learn
 
@@ -274,6 +274,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
 - [Hanzii](https://hanzii.net/) - Chinese dictionary with handwriting, examples and HSK lists. <sub>*For learners* · All levels · 简 · CN · Bilingual · Freemium</sub>
 - [MDBG Chinese Dictionary](https://www.mdbg.net/chinese/dictionary) - Free online Chinese-English dictionary based on CC-CEDICT with handwriting and stroke order. <sub>**Pick** · *For learners* · All levels · 简 · CN · Bilingual</sub>
 - [Pleco](https://www.pleco.com/) - The essential Chinese dictionary app with OCR, reader and flashcards. <sub>*For learners* · All levels · 简 · CN · Bilingual · Freemium</sub>
+- [SentenceCoach](https://sentencecoach.com/) - Free Mandarin sentence checker with English explanations and pinyin, plus HSK word-order exercises. <sub>*For learners* · Beginner–Intermediate · 简繁 · Global · Bilingual</sub>
 - [Tatoeba (Chinese)](https://tatoeba.org/en/sentences/search?from=cmn&to=eng) - Open database of example sentences with translations. <sub>**Pick** · *For learners* · All levels · 简 · CN · Bilingual</sub>
 - [Wenlin](https://wenlin.com/) - Professional Chinese dictionary software with ABC dictionary. <sub>*For learners* · All levels · 简 · CN · Bilingual · Paid · Some content needs login</sub>
 - [Wiktionary (Chinese)](https://en.wiktionary.org/wiki/Category:Chinese_language) - Multilingual entries with etymology, readings and dialect pronunciations. <sub>*For learners* · All levels · 简 · CN · Bilingual</sub>
