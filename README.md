@@ -279,7 +279,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
 - [Wiktionary (Chinese)](https://en.wiktionary.org/wiki/Category:Chinese_language) - Multilingual entries with etymology, readings and dialect pronunciations. <sub>*For learners* · All levels · 简 · CN · Bilingual</sub>
 - [YellowBridge](https://www.yellowbridge.com/chinese/dictionary.php) - Dictionary with etymology, character decomposition and audio. <sub>*For learners* · All levels · 简 · CN · Bilingual</sub>
 - [Youdao Dictionary 有道词典](https://dict.youdao.com/) - Popular Chinese-English dictionary and translator. <sub>*For learners* · All levels · 简 · CN · Bilingual</sub>
-- [Z Turns Daily Phrase Decoder](https://zturnsgo.com/decoder/) - Short bilingual lessons show what everyday Mandarin phrases can imply in context, with pinyin, example dialogues, and possible replies. <sub>*For learners* · Intermediate–Advanced · 简 · Global · Bilingual · Freemium</sub>
+- [Z Turns Daily Phrase Decoder](https://zturnsgo.com/decoder/) - Short bilingual lessons show what everyday Mandarin phrases can imply in context, with pinyin, example dialogues, and possible replies. <sub>*For learners* · Intermediate–Advanced · 简 · Global · Bilingual</sub>
 - [教育部重編國語辭典修訂本](https://dict.revised.moe.edu.tw/) - Taiwan Ministry of Education official Mandarin dictionary. <sub>*For learners* · Intermediate–Advanced · 繁 · TW</sub>
 - [汉典 Zdic](https://www.zdic.net/) - Comprehensive Chinese-Chinese dictionary of characters, words, idioms and classical usage. <sub>**Pick** · *For learners* · All levels · 简 · CN</sub>
 - [萌典 Moedict](https://www.moedict.tw/) - Open-source dictionary of Taiwan MOE data, with Taiwanese and Hakka. <sub>**Pick** · *For learners* · All levels · 繁 · TW</sub>

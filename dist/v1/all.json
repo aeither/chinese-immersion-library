@@ -1,5 +1,5 @@
 {
- "data_version": "c4ccc523e241",
+ "data_version": "a6deaceb87b6",
  "count": 766,
  "resources": [
   {
@@ -6012,7 +6012,7 @@
    "script": "simplified",
    "region": "global",
    "language": "zh+en",
-   "pricing": "freemium",
+   "pricing": "free",
    "tags": [],
    "for_learners": true,
    "dialect": "mandarin",

@@ -615,7 +615,7 @@
     "region": "global",
     "dialect": "mandarin",
     "language": "zh+en",
-    "pricing": "freemium",
+    "pricing": "free",
     "platforms": [
       "web"
     ],
