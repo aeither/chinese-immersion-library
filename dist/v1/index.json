@@ -1,8 +1,8 @@
 {
  "api_version": "v1",
  "schema_version": 1,
- "data_version": "f06ef1079335",
- "count": 765,
+ "data_version": "adfec282e869",
+ "count": 766,
  "endpoints": {
   "all": "all.json",
   "feeds": "feeds.json",
@@ -72,7 +72,7 @@
    "icon": "apps.iphone",
    "web_icon": "smartphone",
    "description": "Apps for flashcards, courses, handwriting and immersion.",
-   "count": 17,
+   "count": 18,
    "path": "categories/apps.json"
   },
   {
@@ -446,6 +446,7 @@
    "analysis",
    "animation",
    "anime",
+   "anki",
    "app",
    "apps",
    "archive",
@@ -544,6 +545,7 @@
    "grammar",
    "groups",
    "guides",
+   "handwriting",
    "hardware",
    "health",
    "history",

@@ -1,6 +1,6 @@
 {
- "data_version": "f06ef1079335",
- "count": 765,
+ "data_version": "adfec282e869",
+ "count": 766,
  "resources": [
   {
    "id": "acquire-mandarin",
@@ -6270,6 +6270,38 @@
     "android"
    ],
    "login": "required",
+   "recommended": false
+  },
+  {
+   "id": "hanziskills",
+   "name": "HanziSkills",
+   "url": "https://hanziskills.com/",
+   "description": "Multilingual Chinese character dictionary with stroke order, pinyin, audio, handwriting worksheets and HSK word lists.",
+   "category": "apps",
+   "type": "website",
+   "level": [
+    "beginner",
+    "intermediate",
+    "advanced"
+   ],
+   "script": "simplified",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "free",
+   "tags": [
+    "anki",
+    "characters",
+    "dictionary",
+    "handwriting",
+    "hsk",
+    "stroke-order"
+   ],
+   "for_learners": true,
+   "dialect": "mandarin",
+   "platforms": [
+    "web"
+   ],
+   "login": "none",
    "recommended": false
   },
   {
