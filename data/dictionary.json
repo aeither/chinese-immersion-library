@@ -598,5 +598,28 @@
       "android"
     ],
     "login": "none"
+  },
+  {
+    "id": "z-turns-daily-phrase-decoder",
+    "name": "Z Turns Daily Phrase Decoder",
+    "url": "https://zturnsgo.com/decoder/",
+    "description": "Short bilingual lessons show what everyday Mandarin phrases can imply in context, with pinyin, example dialogues, and possible replies.",
+    "category": "dictionary",
+    "type": "website",
+    "level": [
+      "intermediate",
+      "advanced"
+    ],
+    "for_learners": true,
+    "script": "simplified",
+    "region": "global",
+    "dialect": "mandarin",
+    "language": "zh+en",
+    "pricing": "free",
+    "platforms": [
+      "web"
+    ],
+    "login": "none",
+    "notes": "Decoder lessons are free to read without signing in. Z Turns offers optional paid services elsewhere on the site."
   }
 ]

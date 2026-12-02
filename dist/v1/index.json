@@ -1,8 +1,8 @@
 {
  "api_version": "v1",
  "schema_version": 1,
- "data_version": "3d806a124107",
- "count": 766,
+ "data_version": "c4f826789bb7",
+ "count": 767,
  "endpoints": {
   "all": "all.json",
   "feeds": "feeds.json",
@@ -61,7 +61,7 @@
    "icon": "character.book.closed.fill",
    "web_icon": "book-a",
    "description": "Dictionaries, translators, stroke order and sentence tools.",
-   "count": 22,
+   "count": 23,
    "path": "categories/dictionary.json"
   },
   {

@@ -8,8 +8,8 @@
   "web_icon": "book-a",
   "description": "Dictionaries, translators, stroke order and sentence tools."
  },
- "data_version": "3d806a124107",
- "count": 22,
+ "data_version": "c4f826789bb7",
+ "count": 23,
  "resources": [
   {
    "id": "arch-chinese",
@@ -544,6 +544,31 @@
    ],
    "login": "none",
    "recommended": false
+  },
+  {
+   "id": "z-turns-daily-phrase-decoder",
+   "name": "Z Turns Daily Phrase Decoder",
+   "url": "https://zturnsgo.com/decoder/",
+   "description": "Short bilingual lessons show what everyday Mandarin phrases can imply in context, with pinyin, example dialogues, and possible replies.",
+   "category": "dictionary",
+   "type": "website",
+   "level": [
+    "intermediate",
+    "advanced"
+   ],
+   "script": "simplified",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "free",
+   "tags": [],
+   "for_learners": true,
+   "dialect": "mandarin",
+   "platforms": [
+    "web"
+   ],
+   "login": "none",
+   "recommended": false,
+   "notes": "Decoder lessons are free to read without signing in. Z Turns offers optional paid services elsewhere on the site."
   },
   {
    "id": "jiao-yu-bu-zhong-bian-guo-yu-ci-dian-xiu-ding-ben",
