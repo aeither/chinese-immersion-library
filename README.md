@@ -17,11 +17,11 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
 - **[Learn](#learn)**
   - <img src="assets/icons/circle-play.svg" width="14" height="14" alt=""> [Learn Chinese: Video](#learn-chinese-video) · 61
   - <img src="assets/icons/headphones.svg" width="14" height="14" alt=""> [Learn Chinese: Podcasts](#learn-chinese-podcasts) · 53
-  - <img src="assets/icons/book-open.svg" width="14" height="14" alt=""> [Graded Reading](#graded-reading) · 22
+  - <img src="assets/icons/book-open.svg" width="14" height="14" alt=""> [Graded Reading](#graded-reading) · 23
   - <img src="assets/icons/graduation-cap.svg" width="14" height="14" alt=""> [Courses & Grammar](#courses--grammar) · 24
-  - <img src="assets/icons/book-a.svg" width="14" height="14" alt=""> [Dictionaries & Tools](#dictionaries--tools) · 23
-  - <img src="assets/icons/smartphone.svg" width="14" height="14" alt=""> [Learning Apps](#learning-apps) · 17
-  - <img src="assets/icons/badge-check.svg" width="14" height="14" alt=""> [HSK & TOCFL](#hsk--tocfl) · 10
+  - <img src="assets/icons/book-a.svg" width="14" height="14" alt=""> [Dictionaries & Tools](#dictionaries--tools) · 24
+  - <img src="assets/icons/smartphone.svg" width="14" height="14" alt=""> [Learning Apps](#learning-apps) · 18
+  - <img src="assets/icons/badge-check.svg" width="14" height="14" alt=""> [HSK & TOCFL](#hsk--tocfl) · 11
   - <img src="assets/icons/users.svg" width="14" height="14" alt=""> [Tutors & Community](#tutors--community) · 9
   - <img src="assets/icons/globe.svg" width="14" height="14" alt=""> [About China (English)](#about-china-english) · 14
 - **[Read](#read)**
@@ -54,7 +54,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
   - <img src="assets/icons/mic.svg" width="14" height="14" alt=""> [Chinese Podcasts](#chinese-podcasts) · 36
   - <img src="assets/icons/radio.svg" width="14" height="14" alt=""> [Radio & Audiobooks](#radio--audiobooks) · 10
 
-**766 resources, 137 picks.** After each entry: **Pick** for well-known, free resources that open without an account, *For learners* when it is made for learners, then level · 简 simplified / 繁 traditional · region · language if not all Chinese · pricing if not free · Chinese subtitles or transcripts as text · login needs.
+**770 resources, 137 picks.** After each entry: **Pick** for well-known, free resources that open without an account, *For learners* when it is made for learners, then level · 简 simplified / 繁 traditional · region · language if not all Chinese · pricing if not free · Chinese subtitles or transcripts as text · login needs.
 
 ## Learn
 
@@ -206,6 +206,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
 - [Global Storybooks: Chinese](https://globalstorybooks.net/) - Free illustrated children's stories in Mandarin and Cantonese with audio. <sub>**Pick** · *For learners* · Beginner–Intermediate · 简 · CN · Bilingual</sub>
 - [Haodoo 好讀](https://www.haodoo.net/) - Free classic and modern Chinese e-books (traditional characters). <sub>Intermediate–Advanced · 繁 · TW</sub>
 - [HSK Reading](https://hskreading.com/) - Free reading passages for HSK 1-6 with comprehension questions. <sub>**Pick** · *For learners* · Beginner–Intermediate · 简 · CN · Bilingual</sub>
+- [HSK Studio](https://hsk.fulinlabs.com/) - Paste any Chinese text and tap words for pinyin, meaning and audio; save words for spaced-repetition review. Also has 36 graded HSK 1-4 stories, an HSK level checker and text analyzer, and Anki/Pleco export. No account needed. <sub>*For learners* · All levels · 简 · Global · Bilingual</sub>
 - [HSKStory](https://hskstory.com) - Graded multi-chapter stories for HSK 1-9 (HSK 3.0 word lists) with native-speaker audio, word-by-word highlighting, tap-for-pinyin and definitions, and FSRS flashcards for saved words. <sub>*For learners* · All levels · 简 · Global · Bilingual · Freemium · Some content needs login</sub>
 - [Let's Read Asia](https://www.letsreadasia.org/) - Free digital children's books in many languages including Chinese. <sub>**Pick** · *For learners* · Beginner–Intermediate · 简 · CN · Bilingual</sub>
 - [LingQ Chinese](https://www.lingq.com/en/learn-chinese-online/) - Import and read any Chinese content with word tracking and audio. <sub>*For learners* · Beginner–Intermediate · 简 · CN · Bilingual · Freemium · Login required</sub>
@@ -280,6 +281,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
 - [Wiktionary (Chinese)](https://en.wiktionary.org/wiki/Category:Chinese_language) - Multilingual entries with etymology, readings and dialect pronunciations. <sub>*For learners* · All levels · 简 · CN · Bilingual</sub>
 - [YellowBridge](https://www.yellowbridge.com/chinese/dictionary.php) - Dictionary with etymology, character decomposition and audio. <sub>*For learners* · All levels · 简 · CN · Bilingual</sub>
 - [Youdao Dictionary 有道词典](https://dict.youdao.com/) - Popular Chinese-English dictionary and translator. <sub>*For learners* · All levels · 简 · CN · Bilingual</sub>
+- [Z Turns Daily Phrase Decoder](https://zturnsgo.com/decoder/) - Short bilingual lessons show what everyday Mandarin phrases can imply in context, with pinyin, example dialogues, and possible replies. <sub>*For learners* · Intermediate–Advanced · 简 · Global · Bilingual</sub>
 - [教育部重編國語辭典修訂本](https://dict.revised.moe.edu.tw/) - Taiwan Ministry of Education official Mandarin dictionary. <sub>*For learners* · Intermediate–Advanced · 繁 · TW</sub>
 - [汉典 Zdic](https://www.zdic.net/) - Comprehensive Chinese-Chinese dictionary of characters, words, idioms and classical usage. <sub>**Pick** · *For learners* · All levels · 简 · CN</sub>
 - [萌典 Moedict](https://www.moedict.tw/) - Open-source dictionary of Taiwan MOE data, with Taiwanese and Hakka. <sub>**Pick** · *For learners* · All levels · 繁 · TW</sub>
@@ -299,6 +301,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
 - [Dong Chinese App](https://www.dong-chinese.com/learn) - Character-by-character learning path with etymology. <sub>*For learners* · Beginner–Intermediate · 简 · CN · Bilingual · Freemium · Login required</sub>
 - [Drops (Chinese)](https://languagedrops.com/) - Five-minute visual vocabulary games. <sub>*For learners* · Beginner–Intermediate · 简 · CN · Bilingual · Freemium · Login required</sub>
 - [Hanping Chinese Dictionary](https://hanpingchinese.com/) - Android Chinese dictionary with popup and OCR. <sub>*For learners* · Beginner–Intermediate · 简 · CN · Bilingual · Freemium · Login required</sub>
+- [HanziSkills](https://hanziskills.com/) - Multilingual Chinese character dictionary with stroke order, pinyin, audio, handwriting worksheets and HSK word lists. <sub>*For learners* · All levels · 简 · Global · Bilingual</sub>
 - [HelloChinese](https://www.hellochinese.cc/) - Gamified beginner course with speech recognition and handwriting. <sub>*For learners* · Beginner–Intermediate · 简 · CN · Bilingual · Freemium · Login required</sub>
 - [Language Reactor](https://www.languagereactor.com/) - Dual subtitles and dictionary for Netflix and YouTube. <sub>*For learners* · Beginner–Intermediate · 简 · CN · Bilingual · Freemium · Login required</sub>
 - [LingoDeer](https://www.lingodeer.com/) - Grammar-focused Asian language course app. <sub>*For learners* · Beginner–Intermediate · 简 · CN · Bilingual · Freemium · Login required</sub>
@@ -325,6 +328,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
 - [HSK Lord](https://hsklord.com/) - HSK 3.0 vocabulary, guides and practice. <sub>*For learners* · All levels · 简 · CN · Bilingual</sub>
 - [HSK Mock](https://www.hskmock.com/) - Online HSK mock exams with real test format. <sub>*For learners* · All levels · 简 · CN · Bilingual · Freemium · Some content needs login</sub>
 - [HSK Online (汉语考试服务网)](https://www.hskonline.com/) - HSK mock tests and preparation. <sub>*For learners* · All levels · 简 · CN · Bilingual · Some content needs login</sub>
+- [KaoMate HSK 3.0 Mock Test and Practice Questions](https://kaomate.com/en/guides/hsk-mock-test/) - Try original Chinese practice questions with English explanations for HSK 1–6 and the combined HSK 7–9 exam, then use the linked official demo to practise under time limits. <sub>*For learners* · All levels · 简 · Global · Bilingual</sub>
 - [Mandarin Bean HSK](https://mandarinbean.com/hsk/) - HSK-levelled readings and vocabulary. <sub>*For learners* · All levels · 简 · CN · Bilingual</sub>
 - [SC-TOP TOCFL](https://tocfl.edu.tw/) - Official Taiwan TOCFL exam information and practice tests. <sub>*For learners* · All levels · 繁 · TW · Bilingual</sub>
 

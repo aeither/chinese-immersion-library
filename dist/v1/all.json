@@ -1,6 +1,6 @@
 {
- "data_version": "b1d0bbcbe8e7",
- "count": 766,
+ "data_version": "036eee7df848",
+ "count": 770,
  "resources": [
   {
    "id": "acquire-mandarin",
@@ -4453,6 +4453,35 @@
    }
   },
   {
+   "id": "hsk-studio",
+   "name": "HSK Studio",
+   "url": "https://hsk.fulinlabs.com/",
+   "description": "Paste any Chinese text and tap words for pinyin, meaning and audio; save words for spaced-repetition review. Also has 36 graded HSK 1-4 stories, an HSK level checker and text analyzer, and Anki/Pleco export. No account needed.",
+   "category": "graded_reading",
+   "type": "website",
+   "level": [
+    "beginner",
+    "intermediate",
+    "advanced"
+   ],
+   "script": "simplified",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "free",
+   "tags": [
+    "hsk",
+    "reader",
+    "spaced-repetition"
+   ],
+   "for_learners": true,
+   "dialect": "mandarin",
+   "platforms": [
+    "web"
+   ],
+   "login": "none",
+   "recommended": false
+  },
+  {
    "id": "hskstory",
    "name": "HSKStory",
    "url": "https://hskstory.com",
@@ -6028,6 +6057,31 @@
    "recommended": false
   },
   {
+   "id": "z-turns-daily-phrase-decoder",
+   "name": "Z Turns Daily Phrase Decoder",
+   "url": "https://zturnsgo.com/decoder/",
+   "description": "Short bilingual lessons show what everyday Mandarin phrases can imply in context, with pinyin, example dialogues, and possible replies.",
+   "category": "dictionary",
+   "type": "website",
+   "level": [
+    "intermediate",
+    "advanced"
+   ],
+   "script": "simplified",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "free",
+   "tags": [],
+   "for_learners": true,
+   "dialect": "mandarin",
+   "platforms": [
+    "web"
+   ],
+   "login": "none",
+   "recommended": false,
+   "notes": "Decoder lessons are free to read without signing in. Z Turns offers optional paid services elsewhere on the site."
+  },
+  {
    "id": "jiao-yu-bu-zhong-bian-guo-yu-ci-dian-xiu-ding-ben",
    "name": "教育部重編國語辭典修訂本",
    "url": "https://dict.revised.moe.edu.tw/",
@@ -6299,6 +6353,38 @@
     "android"
    ],
    "login": "required",
+   "recommended": false
+  },
+  {
+   "id": "hanziskills",
+   "name": "HanziSkills",
+   "url": "https://hanziskills.com/",
+   "description": "Multilingual Chinese character dictionary with stroke order, pinyin, audio, handwriting worksheets and HSK word lists.",
+   "category": "apps",
+   "type": "website",
+   "level": [
+    "beginner",
+    "intermediate",
+    "advanced"
+   ],
+   "script": "simplified",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "free",
+   "tags": [
+    "anki",
+    "characters",
+    "dictionary",
+    "handwriting",
+    "hsk",
+    "stroke-order"
+   ],
+   "for_learners": true,
+   "dialect": "mandarin",
+   "platforms": [
+    "web"
+   ],
+   "login": "none",
    "recommended": false
   },
   {
@@ -6782,6 +6868,35 @@
     "web"
    ],
    "login": "partial",
+   "recommended": false
+  },
+  {
+   "id": "kaomate-hsk-3-examples",
+   "name": "KaoMate HSK 3.0 Mock Test and Practice Questions",
+   "url": "https://kaomate.com/en/guides/hsk-mock-test/",
+   "description": "Try original Chinese practice questions with English explanations for HSK 1–6 and the combined HSK 7–9 exam, then use the linked official demo to practise under time limits.",
+   "category": "exam",
+   "type": "website",
+   "level": [
+    "beginner",
+    "intermediate",
+    "advanced"
+   ],
+   "script": "simplified",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "free",
+   "tags": [
+    "hsk",
+    "mock-tests",
+    "worked-examples"
+   ],
+   "for_learners": true,
+   "dialect": "mandarin",
+   "platforms": [
+    "web"
+   ],
+   "login": "none",
    "recommended": false
   },
   {
