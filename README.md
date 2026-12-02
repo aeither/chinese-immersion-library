@@ -20,7 +20,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
   - <img src="assets/icons/book-open.svg" width="14" height="14" alt=""> [Graded Reading](#graded-reading) · 22
   - <img src="assets/icons/graduation-cap.svg" width="14" height="14" alt=""> [Courses & Grammar](#courses--grammar) · 24
   - <img src="assets/icons/book-a.svg" width="14" height="14" alt=""> [Dictionaries & Tools](#dictionaries--tools) · 24
-  - <img src="assets/icons/smartphone.svg" width="14" height="14" alt=""> [Learning Apps](#learning-apps) · 17
+  - <img src="assets/icons/smartphone.svg" width="14" height="14" alt=""> [Learning Apps](#learning-apps) · 18
   - <img src="assets/icons/badge-check.svg" width="14" height="14" alt=""> [HSK & TOCFL](#hsk--tocfl) · 11
   - <img src="assets/icons/users.svg" width="14" height="14" alt=""> [Tutors & Community](#tutors--community) · 9
   - <img src="assets/icons/globe.svg" width="14" height="14" alt=""> [About China (English)](#about-china-english) · 14
@@ -54,7 +54,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
   - <img src="assets/icons/mic.svg" width="14" height="14" alt=""> [Chinese Podcasts](#chinese-podcasts) · 36
   - <img src="assets/icons/radio.svg" width="14" height="14" alt=""> [Radio & Audiobooks](#radio--audiobooks) · 10
 
-**768 resources, 137 picks.** After each entry: **Pick** for well-known, free resources that open without an account, *For learners* when it is made for learners, then level · 简 simplified / 繁 traditional · region · language if not all Chinese · pricing if not free · Chinese subtitles or transcripts as text · login needs.
+**769 resources, 137 picks.** After each entry: **Pick** for well-known, free resources that open without an account, *For learners* when it is made for learners, then level · 简 simplified / 繁 traditional · region · language if not all Chinese · pricing if not free · Chinese subtitles or transcripts as text · login needs.
 
 ## Learn
 
@@ -300,6 +300,7 @@ This list powers the Feed tab of [Hanzi Popup](https://krmanik.github.io/hanzipo
 - [Dong Chinese App](https://www.dong-chinese.com/learn) - Character-by-character learning path with etymology. <sub>*For learners* · Beginner–Intermediate · 简 · CN · Bilingual · Freemium · Login required</sub>
 - [Drops (Chinese)](https://languagedrops.com/) - Five-minute visual vocabulary games. <sub>*For learners* · Beginner–Intermediate · 简 · CN · Bilingual · Freemium · Login required</sub>
 - [Hanping Chinese Dictionary](https://hanpingchinese.com/) - Android Chinese dictionary with popup and OCR. <sub>*For learners* · Beginner–Intermediate · 简 · CN · Bilingual · Freemium · Login required</sub>
+- [HanziSkills](https://hanziskills.com/) - Multilingual Chinese character dictionary with stroke order, pinyin, audio, handwriting worksheets and HSK word lists. <sub>*For learners* · All levels · 简 · Global · Bilingual</sub>
 - [HelloChinese](https://www.hellochinese.cc/) - Gamified beginner course with speech recognition and handwriting. <sub>*For learners* · Beginner–Intermediate · 简 · CN · Bilingual · Freemium · Login required</sub>
 - [Language Reactor](https://www.languagereactor.com/) - Dual subtitles and dictionary for Netflix and YouTube. <sub>*For learners* · Beginner–Intermediate · 简 · CN · Bilingual · Freemium · Login required</sub>
 - [LingoDeer](https://www.lingodeer.com/) - Grammar-focused Asian language course app. <sub>*For learners* · Beginner–Intermediate · 简 · CN · Bilingual · Freemium · Login required</sub>
