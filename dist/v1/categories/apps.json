@@ -8,8 +8,8 @@
   "web_icon": "smartphone",
   "description": "Apps for flashcards, courses, handwriting and immersion."
  },
- "data_version": "787e48a31ff9",
- "count": 17,
+ "data_version": "036eee7df848",
+ "count": 18,
  "resources": [
   {
    "id": "anki",
@@ -200,6 +200,38 @@
     "android"
    ],
    "login": "required",
+   "recommended": false
+  },
+  {
+   "id": "hanziskills",
+   "name": "HanziSkills",
+   "url": "https://hanziskills.com/",
+   "description": "Multilingual Chinese character dictionary with stroke order, pinyin, audio, handwriting worksheets and HSK word lists.",
+   "category": "apps",
+   "type": "website",
+   "level": [
+    "beginner",
+    "intermediate",
+    "advanced"
+   ],
+   "script": "simplified",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "free",
+   "tags": [
+    "anki",
+    "characters",
+    "dictionary",
+    "handwriting",
+    "hsk",
+    "stroke-order"
+   ],
+   "for_learners": true,
+   "dialect": "mandarin",
+   "platforms": [
+    "web"
+   ],
+   "login": "none",
    "recommended": false
   },
   {

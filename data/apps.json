@@ -455,5 +455,36 @@
       "android"
     ],
     "login": "required"
+  },
+  {
+    "id": "hanziskills",
+    "name": "HanziSkills",
+    "url": "https://hanziskills.com/",
+    "description": "Multilingual Chinese character dictionary with stroke order, pinyin, audio, handwriting worksheets and HSK word lists.",
+    "category": "apps",
+    "type": "website",
+    "tags": [
+      "characters",
+      "dictionary",
+      "stroke-order",
+      "hsk",
+      "handwriting",
+      "anki"
+    ],
+    "level": [
+      "beginner",
+      "intermediate",
+      "advanced"
+    ],
+    "for_learners": true,
+    "script": "simplified",
+    "region": "global",
+    "dialect": "mandarin",
+    "language": "zh+en",
+    "pricing": "free",
+    "platforms": [
+      "web"
+    ],
+    "login": "none"
   }
 ]

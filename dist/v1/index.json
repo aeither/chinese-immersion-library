@@ -1,8 +1,8 @@
 {
  "api_version": "v1",
  "schema_version": 1,
- "data_version": "787e48a31ff9",
- "count": 765,
+ "data_version": "036eee7df848",
+ "count": 770,
  "endpoints": {
   "all": "all.json",
   "feeds": "feeds.json",
@@ -39,7 +39,7 @@
    "icon": "book.pages",
    "web_icon": "book-open",
    "description": "Graded readers, levelled news and stories for learners.",
-   "count": 21,
+   "count": 23,
    "path": "categories/graded_reading.json"
   },
   {
@@ -61,7 +61,7 @@
    "icon": "character.book.closed.fill",
    "web_icon": "book-a",
    "description": "Dictionaries, translators, stroke order and sentence tools.",
-   "count": 22,
+   "count": 24,
    "path": "categories/dictionary.json"
   },
   {
@@ -72,7 +72,7 @@
    "icon": "apps.iphone",
    "web_icon": "smartphone",
    "description": "Apps for flashcards, courses, handwriting and immersion.",
-   "count": 17,
+   "count": 18,
    "path": "categories/apps.json"
   },
   {
@@ -446,6 +446,7 @@
    "analysis",
    "animation",
    "anime",
+   "anki",
    "app",
    "apps",
    "archive",
@@ -544,6 +545,7 @@
    "grammar",
    "groups",
    "guides",
+   "handwriting",
    "hardware",
    "health",
    "history",
@@ -662,6 +664,7 @@
    "society",
    "software",
    "songs",
+   "spaced-repetition",
    "speaking",
    "srs",
    "stand-up",
@@ -700,6 +703,7 @@
    "web-fiction",
    "wechat",
    "weekly",
+   "word-order",
    "worked-examples",
    "worksheets",
    "world",
