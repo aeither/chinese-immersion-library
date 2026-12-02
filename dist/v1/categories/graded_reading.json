@@ -8,8 +8,8 @@
   "web_icon": "book-open",
   "description": "Graded readers, levelled news and stories for learners."
  },
- "data_version": "a6deaceb87b6",
- "count": 22,
+ "data_version": "036eee7df848",
+ "count": 23,
  "resources": [
   {
    "id": "bloom-library",
@@ -286,6 +286,35 @@
     "format": "rss",
     "url": "https://hskreading.com/feed/"
    }
+  },
+  {
+   "id": "hsk-studio",
+   "name": "HSK Studio",
+   "url": "https://hsk.fulinlabs.com/",
+   "description": "Paste any Chinese text and tap words for pinyin, meaning and audio; save words for spaced-repetition review. Also has 36 graded HSK 1-4 stories, an HSK level checker and text analyzer, and Anki/Pleco export. No account needed.",
+   "category": "graded_reading",
+   "type": "website",
+   "level": [
+    "beginner",
+    "intermediate",
+    "advanced"
+   ],
+   "script": "simplified",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "free",
+   "tags": [
+    "hsk",
+    "reader",
+    "spaced-repetition"
+   ],
+   "for_learners": true,
+   "dialect": "mandarin",
+   "platforms": [
+    "web"
+   ],
+   "login": "none",
+   "recommended": false
   },
   {
    "id": "hskstory",

@@ -8,8 +8,8 @@
   "web_icon": "book-a",
   "description": "Dictionaries, translators, stroke order and sentence tools."
  },
- "data_version": "a6deaceb87b6",
- "count": 23,
+ "data_version": "036eee7df848",
+ "count": 24,
  "resources": [
   {
    "id": "arch-chinese",
@@ -403,6 +403,35 @@
    ],
    "login": "none",
    "recommended": false
+  },
+  {
+   "id": "sentencecoach",
+   "name": "SentenceCoach",
+   "url": "https://sentencecoach.com/",
+   "description": "Free Mandarin sentence checker with English explanations and pinyin, plus HSK word-order exercises.",
+   "category": "dictionary",
+   "type": "website",
+   "level": [
+    "beginner",
+    "intermediate"
+   ],
+   "script": "both",
+   "region": "global",
+   "language": "zh+en",
+   "pricing": "free",
+   "tags": [
+    "grammar",
+    "hsk",
+    "word-order"
+   ],
+   "for_learners": true,
+   "dialect": "mandarin",
+   "platforms": [
+    "web"
+   ],
+   "login": "none",
+   "recommended": false,
+   "notes": "The checker uses AI and has usage limits. Practice exercises mainly use simplified characters."
   },
   {
    "id": "tatoeba",
