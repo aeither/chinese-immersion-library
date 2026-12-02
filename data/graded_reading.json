@@ -606,5 +606,32 @@
       "android"
     ],
     "login": "partial"
+  },
+  {
+    "id": "hsk-studio",
+    "name": "HSK Studio",
+    "url": "https://hsk.fulinlabs.com/",
+    "description": "Paste any Chinese text and tap words for pinyin, meaning and audio; save words for spaced-repetition review. Also has 36 graded HSK 1-4 stories, an HSK level checker and text analyzer, and Anki/Pleco export. No account needed.",
+    "category": "graded_reading",
+    "type": "website",
+    "tags": [
+      "hsk",
+      "reader",
+      "spaced-repetition"
+    ],
+    "level": [
+      "beginner",
+      "intermediate",
+      "advanced"
+    ],
+    "for_learners": true,
+    "script": "simplified",
+    "region": "global",
+    "language": "zh+en",
+    "pricing": "free",
+    "platforms": [
+      "web"
+    ],
+    "login": "none"
   }
 ]
