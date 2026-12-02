@@ -1,8 +1,8 @@
 {
  "api_version": "v1",
  "schema_version": 1,
- "data_version": "8db26b5fc6cc",
- "count": 769,
+ "data_version": "036eee7df848",
+ "count": 770,
  "endpoints": {
   "all": "all.json",
   "feeds": "feeds.json",
@@ -39,7 +39,7 @@
    "icon": "book.pages",
    "web_icon": "book-open",
    "description": "Graded readers, levelled news and stories for learners.",
-   "count": 22,
+   "count": 23,
    "path": "categories/graded_reading.json"
   },
   {
@@ -664,6 +664,7 @@
    "society",
    "software",
    "songs",
+   "spaced-repetition",
    "speaking",
    "srs",
    "stand-up",
